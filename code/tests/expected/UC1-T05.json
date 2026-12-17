@@ -1,0 +1,16 @@
+{
+  "case_id": "UC1-T05",
+  "decision": "pay",
+  "reason_code": [
+    "CLEAN_MATCH"
+  ],
+  "amount": {
+    "value": 6607298.92,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "PO-7634",
+    "GRN-5620"
+  ],
+  "needs_human": true
+}
